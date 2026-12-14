@@ -1,0 +1,63 @@
+
+# Byte-compiled / optimized / DLL files
+# C extensions
+# Distribution / packaging
+# Environments
+# Home Assistant
+# IDE
+# Installer logs
+# PyInstaller
+# Translations
+# Unit test / coverage reports
+# macOS
+*$py.class
+*.cover
+*.egg
+*.egg-info/
+*.manifest
+*.mo
+*.pot
+*.py[cod]
+*.pyc
+*.so
+*.spec
+*.swo
+*.swp
+*~
+.DS_Store
+.Python
+.cache
+.coverage
+.coverage.*
+.eggs/
+.env
+.hypothesis/
+.idea/
+.installed.cfg
+.pytest_cache/
+.tox/
+.venv
+.vscode/
+ENV/
+__pycache__/
+build/
+config/
+coverage.xml
+develop-eggs/
+dist/
+downloads/
+eggs/
+env.bak/
+env/
+htmlcov/
+lib/
+lib64/
+nosetests.xml
+parts/
+pip-delete-this-directory.txt
+pip-log.txt
+sdist/
+var/
+venv.bak/
+venv/
+wheels/

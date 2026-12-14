@@ -1,0 +1,12 @@
+turn_on:
+  fields:
+    device_id:
+      required: false
+      selector:
+        device:
+          integration: webostv_plus
+    entity_id:
+      required: false
+      selector:
+        entity:
+          integration: webostv_plus

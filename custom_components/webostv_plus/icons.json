@@ -1,0 +1,26 @@
+{
+  "services": {
+    "button": {
+      "service": "mdi:button-pointer"
+    },
+    "command": {
+      "service": "mdi:console"
+    },
+    "select_sound_output": {
+      "service": "mdi:volume-source"
+    },
+    "get_tv_details": {
+      "service": "mdi:television-guide"
+    }
+  },
+  "entity": {
+    "switch": {
+      "power": {
+        "default": "mdi:television",
+        "state": {
+          "off": "mdi:television-off"
+        }
+      }
+    }
+  }
+}
